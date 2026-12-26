@@ -1,5 +1,11 @@
 # 🚀 Proyecto Integrador - Semana 03
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Definir y justificar el **patrón arquitectónico** para tu dominio, documentando la decisión con una matriz de selección y un ADR (Architecture Decision Record).

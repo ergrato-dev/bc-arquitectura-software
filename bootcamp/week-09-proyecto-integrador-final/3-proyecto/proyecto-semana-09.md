@@ -18,6 +18,12 @@
 
 ---
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo del Proyecto Final
 
 Esta semana no construyes algo nuevo. **Documentas, defiendes y reflexionas** sobre todo lo que construiste en las semanas 01–08. El objetivo es demostrar que entiendes las decisiones arquitectónicas que tomaste.

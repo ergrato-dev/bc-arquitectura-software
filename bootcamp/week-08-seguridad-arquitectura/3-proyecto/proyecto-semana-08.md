@@ -8,6 +8,12 @@
 
 ---
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Descripción
 
 Agrega una **capa de seguridad completa** a la API de **tu proyecto personal**. Al finalizar, todas las rutas estarán protegidas con autenticación JWT, la autorización estará controlada por roles (RBAC) propios de tu dominio, y la API resistirá los principales ataques del OWASP Top 10.

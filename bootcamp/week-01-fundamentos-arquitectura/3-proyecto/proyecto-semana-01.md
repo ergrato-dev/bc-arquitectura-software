@@ -1,5 +1,11 @@
 # 🚀 Proyecto Integrador - Semana 01
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo General
 
 Seleccionar un caso de estudio personal que desarrollarás durante las 9 semanas del bootcamp, definiendo la metodología de desarrollo y las decisiones arquitectónicas iniciales de manera justificada.
